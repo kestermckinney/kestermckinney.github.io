@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SeeMyMac | Paul McKinney</title>
-  <meta name="description" content="SeeMyMac is a Rust and GPUI screen sharing app for connecting to Macs from Windows and Linux with Apple High Performance video.">
+  <meta name="description" content="SeeMyMac connects desktop computers and an iPhone app in development to Macs and remote desktops using Apple High Performance, VNC, and RDP.">
   <link rel="canonical" href="https://kestermckinney.github.io/projects/seemymac.html">
   <meta name="theme-color" content="#f6f8fb">
   <link rel="icon" type="image/svg+xml" href="/images/site-logo.svg">
@@ -18,22 +18,23 @@
   </header>
   <main>
     <section class="project-hero">
-      <p class="eyebrow">New project · Now available</p>
+      <p class="eyebrow">Remote desktop · In active development</p>
       <h1 class="hero-words"><span class="wm"><span class="w">Meet</span></span> <span class="wm"><span class="w accent-word">SeeMyMac.</span></span></h1>
-      <p class="lead">I’m building SeeMyMac to give Windows and Linux users a more responsive way to connect to a Mac, using Apple’s High Performance Screen Sharing video.</p>
+      <p class="lead">I’m building SeeMyMac to make it easier to reach my computers from Windows, Linux, macOS, and eventually iPhone. It brings Apple’s High Performance Screen Sharing, VNC, and Remote Desktop Protocol (RDP) connections together.</p>
       <div class="actions"><a class="button button-primary" href="https://github.com/kestermckinney/SeeMyMac">View on GitHub ↗</a><a class="button button-secondary" href="/#projects">Explore more projects</a></div>
     </section>
     <section class="section section-alt"><div class="section-inner seemymac-layout">
-      <div><span class="eyebrow">The idea</span><h2>Keep your Mac within reach.</h2><p>I started SeeMyMac because many Windows and Linux remote desktop apps rely on standard Virtual Network Computing (VNC), which can be slow when connecting to a Mac. I wanted a client that could use Apple’s High Performance Screen Sharing video for a more responsive experience.</p><p>SeeMyMac brings saved computers and remote viewing into one desktop workspace. Search and organize connections, discover Macs on the local network, and connect to a remote display.</p><p>SeeMyMac runs on Windows, Linux, and macOS, and remains in active development.</p></div>
+      <div><span class="eyebrow">The idea</span><h2>Keep your Mac within reach.</h2><p>I started SeeMyMac because many Windows and Linux remote desktop apps rely on standard Virtual Network Computing (VNC), which can be slow when connecting to a Mac. I wanted a client that could use Apple’s High Performance Screen Sharing video for a more responsive experience.</p><p>SeeMyMac brings saved computers and remote viewing into one workspace. Search and organize connections, discover Macs on the local network, and connect to a remote display. Desktop RDP support also opens the door to Windows and Linux remote desktops.</p><p>The desktop app runs on Windows, Linux, and macOS. An iPhone app is in development on the develop branch, with some features still awaiting testing on physical devices.</p></div>
       <img class="seemymac-screenshot" src="/images/seemymac-on-windows.png" alt="SeeMyMac running on Windows" width="4232" height="2375">
     </div></section>
-    <section class="section"><div class="section-inner"><div class="section-heading"><span class="eyebrow">Features</span><h2>Made for the way you connect.</h2></div><div class="card-grid single-row">
-      <article class="project-card"><h3>Organize computers</h3><p>Save connection details, search the list, mark favorites, and return to recent computers.</p></article>
-      <article class="project-card"><h3>Find and connect</h3><p>Connect to a Mac using Apple High Performance Screen Sharing or standard VNC.</p></article>
-      <article class="project-card"><h3>Work remotely</h3><p>View and work with a remote Mac using high-performance video, keyboard, and mouse input.</p></article>
+    <section class="section"><div class="section-inner"><div class="section-heading"><span class="eyebrow">Features</span><h2>Made for the way you connect.</h2></div><div class="card-grid">
+      <article class="project-card"><h3>Organize and discover</h3><p>Save connection details, search and favorite computers, and discover Macs on the local network.</p></article>
+      <article class="project-card"><h3>Connect your way</h3><p>Use Apple High Performance Screen Sharing or standard VNC for a Mac, and RDP for Windows and other remote desktops.</p></article>
+      <article class="project-card"><h3>Work across screens</h3><p>Use keyboard and mouse input and text clipboard sharing, plus remote audio with Apple High Performance and RDP. Desktop sessions also offer virtual displays for Apple High Performance and file transfer and multiple monitors for RDP.</p></article>
+      <article class="project-card"><h3>Take it on iPhone</h3><p>The iPhone app in development adds touch and trackpad controls, keyboard support, local Mac discovery, clipboard sync, and Apple High Performance, VNC, and RDP connections. Some features still need real-device testing.</p></article>
     </div></div></section>
     <section class="section section-alt"><div class="section-inner"><div class="section-heading"><span class="eyebrow">A closer look</span><h2>A closer look at SeeMyMac.</h2></div><div class="placeholder-grid"><img class="seemymac-screenshot" src="/images/seemymac-connections.png" alt="SeeMyMac saved connections" loading="lazy"><img class="seemymac-screenshot" src="/images/seemymac-desktop.png" alt="A remote desktop session in SeeMyMac" loading="lazy"></div></div></section>
-    <section class="section"><div class="section-inner"><div class="section-heading"><span class="eyebrow">Under the hood</span><h2>Built in the open.</h2></div><p class="wide-copy">SeeMyMac is built in Rust with GPUI. Its Apple High Performance protocol and video decoding are implemented in Rust, without an external Python bridge. The repository includes development notes, tests, and the current validation status.</p><a class="text-link" href="https://github.com/kestermckinney/SeeMyMac">Read the project documentation ↗</a></div></section>
+    <section class="section"><div class="section-inner"><div class="section-heading"><span class="eyebrow">Under the hood</span><h2>Built in the open.</h2></div><p class="wide-copy">SeeMyMac is built in Rust with GPUI. Its desktop Apple High Performance protocol and video decoding are implemented in Rust, without an external Python bridge. The iPhone app uses SwiftUI and the shared Rust protocol code, with hardware-accelerated HEVC video. The repository includes development notes, tests, and the current validation status.</p><a class="text-link" href="https://github.com/kestermckinney/SeeMyMac/tree/develop">Read the develop documentation ↗</a></div></section>
   </main>
   <footer class="site-footer"><div class="footer-inner"><div class="footer-nav"><div class="footer-col"><h4>Explore</h4><a href="/">Home</a><a href="/#projects">Projects</a><a href="/#connect">Connect</a></div><div class="footer-col"><h4>Projects</h4><a href="/projects/seemymac.html">SeeMyMac</a><a href="/projects/projectnotes.html">Project Notes</a><a href="/projects/sqlitesyncpro.html">Sqlite Sync Pro</a></div><div class="footer-col"><h4>Connect</h4><a href="https://github.com/kestermckinney">GitHub</a><a href="https://www.linkedin.com/in/kestermckinney/">LinkedIn</a></div></div><div class="footer-legal"><p>Built as a static GitHub Pages site.</p><a href="https://github.com/kestermckinney/kestermckinney.github.io">Source</a></div></div></footer>
 </body>
