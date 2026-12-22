@@ -10,11 +10,12 @@
   <link rel="icon" type="image/svg+xml" href="/images/site-logo.svg">
   <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/styles.css">
+  <script src="/theme.js"></script>
 </head>
 <body class="home-page project-page">
   <header class="site-header">
     <a class="brand" href="/"><span class="brand-mark"><img src="/images/site-logo.svg" alt="" width="32" height="32"></span><span><strong>Paul McKinney</strong><small>Digital Solutions</small></span></a>
-    <nav class="site-nav" aria-label="Primary"><a href="/">Home</a><a href="/projects/seemymac.html">SeeMyMac</a><a href="https://github.com/kestermckinney/SeeMyMac">Repository</a></nav>
+    <nav class="site-nav" aria-label="Primary"><a href="/">Home</a><a href="/projects/seemymac.html">SeeMyMac</a><a href="https://github.com/kestermckinney/SeeMyMac">Repository</a>  <button class="theme-toggle" type="button" aria-label="Switch color theme">Dark mode</button></nav>
   </header>
   <main>
     <section class="project-hero">
@@ -31,6 +32,9 @@
       <p>When you connect, SeeMyMac exchanges the information needed for the session with the remote computer. Depending on the protocol and your settings, this can include authentication information, screen images, keyboard and pointer input, audio, clipboard text, and files. The remote computer and its administrator control how information is handled on that computer.</p>
       <h3>Discovery and network services</h3>
       <p>When you search for computers, SeeMyMac may look for available services on your local network. If you use Tailscale or another network service to reach a computer, that service handles information needed to provide the connection under its own privacy terms.</p>
+      <h3>Tailscale on iPhone</h3>
+      <p>If you sign in to Tailscale from SeeMyMac on iPhone, the app joins your tailnet as its own device while it is open. Tailscale’s coordination service uses account and device information to manage the connection; this can include your account identifier, device name, operating system, IP addresses, public key, and connection metadata. Depending on your network, traffic may travel through a relay. See the <a href="https://tailscale.com/legal/privacy-policy">Tailscale Privacy Policy</a> for details.</p>
+      <p>You can sign out in SeeMyMac’s Tailscale settings, which removes the iPhone device from the tailnet. If you choose a self-hosted control server, its operator handles the information needed to coordinate your network under that operator’s own practices.</p>
       <h2>2. Updates and third-party services</h2>
       <p>Desktop versions can check GitHub for updates and download an update when you choose to install one. You can turn off automatic update checks in the desktop app’s settings. GitHub may receive ordinary connection information, such as your IP address, when your device contacts it. App stores and other services you choose to use have their own privacy policies.</p>
       <h2>3. Diagnostics and support</h2>

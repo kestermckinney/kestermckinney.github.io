@@ -904,3 +904,21 @@ h3 {
 @media (max-width: 760px) { .project-page .project-hero { padding: 4rem 1.5rem; } .placeholder-grid { grid-template-columns: 1fr; } }
 
 .seemymac-screenshot { display: block; width: 100%; height: auto; background: #f1f4f9; border: 1px solid #d5dde8; border-radius: 16px; box-shadow: 0 18px 45px rgba(15,27,45,.1); }
+
+/* SeeMyMac iPhone screenshots and the shared appearance control. */
+.iphone-gallery { display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; }
+.iphone-gallery figure { margin: 0; width: min(100%, 260px); }
+.iphone-gallery img { display: block; width: 100%; height: auto; border-radius: 24px; border: 1px solid var(--line); box-shadow: var(--shadow-md); }
+.iphone-gallery figcaption { color: var(--muted); font-size: .9rem; margin-top: .8rem; }
+.theme-toggle { font: inherit; font-size: .85rem; font-weight: 600; color: var(--soft); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: .4rem .8rem; cursor: pointer; }
+.theme-toggle:hover, .theme-toggle:focus-visible { color: var(--ink); border-color: var(--accent); }
+html[data-theme="dark"] .home-page { color-scheme: dark; --bg: #101824; --bg-section: #172332; --ink: #f2f5fa; --muted: #c1cbd9; --soft: #bdc9d8; --line: #394a5d; --accent: #96bfff; --accent-hover: #c3dcff; --accent-light: #263c58; }
+html[data-theme="dark"] .home-page .hero .lead, html[data-theme="dark"] .project-page .project-hero .lead, html[data-theme="dark"] .seemymac-copy p { color: var(--muted); }
+html[data-theme="dark"] .home-page .hero .eyebrow { color: var(--accent); background: #263c58; }
+html[data-theme="dark"] .home-page .button-secondary, html[data-theme="dark"] .home-page .project-card, html[data-theme="dark"] .home-page .approach-card, html[data-theme="dark"] .home-page .contact-card, html[data-theme="dark"] .seemymac-section { background: var(--bg-section); border-color: var(--line); color: var(--ink); }
+html[data-theme="dark"] .home-page .section-alt, html[data-theme="dark"] .project-page .screenshot-card { border-color: var(--line); }
+html[data-theme="dark"] .home-page .pill { background: #263c58; border-color: var(--line); }
+html[data-theme="dark"] .accent-word { color: var(--accent); }
+@media (max-width: 640px) { .iphone-gallery { justify-content: center; } .theme-toggle { margin: .2rem; } }
+html[data-theme="dark"] .home-page .button-primary { background: #96bfff; color: #10223a; }
+html[data-theme="dark"] .home-page .button-primary:hover { background: #c3dcff; color: #10223a; }
