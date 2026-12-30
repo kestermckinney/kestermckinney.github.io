@@ -922,3 +922,9 @@ html[data-theme="dark"] .accent-word { color: var(--accent); }
 @media (max-width: 640px) { .iphone-gallery { justify-content: center; } .theme-toggle { margin: .2rem; } }
 html[data-theme="dark"] .home-page .button-primary { background: #96bfff; color: #10223a; }
 html[data-theme="dark"] .home-page .button-primary:hover { background: #c3dcff; color: #10223a; }
+
+/* Project Notes Pro's sun and moon control, shared by project pages. */
+.theme-toggle-icon { display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; color: var(--ink); }
+.theme-toggle-icon:hover, .theme-toggle-icon:focus-visible { background: var(--bg-section); }
+.theme-toggle-icon .theme-sun, html[data-theme="dark"] .theme-toggle-icon .theme-moon { display: none; }
+html[data-theme="dark"] .theme-toggle-icon .theme-sun { display: block; }

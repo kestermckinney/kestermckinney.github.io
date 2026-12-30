@@ -8,7 +8,8 @@
     if (!button) return;
     function update() {
       var dark = document.documentElement.dataset.theme === 'dark';
-      button.textContent = dark ? 'Light mode' : 'Dark mode';
+      if (!button.classList.contains('theme-toggle-icon')) button.textContent = dark ? 'Light mode' : 'Dark mode';
+      button.setAttribute('title', dark ? 'Switch to light mode' : 'Switch to dark mode');
       button.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
     }
     button.addEventListener('click', function () {
