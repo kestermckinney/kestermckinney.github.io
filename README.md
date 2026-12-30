@@ -4,6 +4,7 @@ Static GitHub Pages site for Paul McKinney and the featured projects:
 
 - [ProjectNotes](https://github.com/kestermckinney/ProjectNotes)
 - [SqliteSyncPro](https://github.com/kestermckinney/SqliteSyncPro)
+- [BitSquash](https://github.com/kestermckinney/BitSquash)
 - [SeeMyMac](https://github.com/kestermckinney/SeeMyMac)
 
 The site uses plain HTML and CSS; it does not require a build step. To preview it locally, serve the repository root with a static web server.
